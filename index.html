@@ -7,11 +7,12 @@
   <meta name="description" content="AnyNameOS is an enterprise AI operating environment: employees and AI workers complete business workflows across your existing systems, with explicit approvals, verified results, and an evidence record for every case.">
   <meta name="robots" content="index, follow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
   <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#0b2b33">
+  <meta name="theme-color" content="#0b1f33">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/output.css">
+  <script src="assets/motion.js"></script>
 </head>
 <body class="bg-paper font-sans text-ink antialiased">
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">Skip to content</a>
@@ -19,78 +20,85 @@
   <header class="border-b border-line bg-paper">
     <nav class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-4" aria-label="Main">
       <a href="#main" class="flex items-center gap-2.5 font-bold tracking-tight">
-        <span class="inline-block size-3.5 rounded-[3px] bg-accent" aria-hidden="true"></span>
+        <svg viewBox="0 0 120 94" class="size-6 shrink-0" aria-hidden="true" fill="none" stroke-width="11">
+          <path d="M56 8H92a17 17 0 0 1 17 17v22a17 17 0 0 1-17 17H56a17 17 0 0 1-17-17V25a17 17 0 0 1 17-17Z" stroke="#0b1f33"/>
+          <path d="M27 28h36a17 17 0 0 1 17 17v22a17 17 0 0 1-17 17H27a17 17 0 0 1-17-17V45a17 17 0 0 1 17-17Z" stroke="#0b1f33"/>
+          <path d="M56 8A17 17 0 0 0 39 25v22a17 17 0 0 0 17 17h18" stroke="#00c2a8" stroke-linecap="round"/>
+          <path d="M39 28h24a17 17 0 0 1 17 17" stroke="#00c2a8" stroke-linecap="round"/>
+          <path d="M80 50v17a17 17 0 0 1-17 17H50" stroke="#00c2a8" stroke-linecap="round"/>
+          <path d="M80 45v22" stroke="#0b1f33"/>
+        </svg>
         AnyNameOS
       </a>
       <div class="hidden items-center gap-7 text-sm font-medium text-ink-soft md:flex">
-        <a class="rounded-lg px-1 py-1 transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" href="#how-it-works">How it works</a>
-        <a class="rounded-lg px-1 py-1 transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" href="#work-contract">Work Contract</a>
-        <a class="rounded-lg px-1 py-1 transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" href="#evidence-ledger">Evidence Ledger</a>
-        <a class="rounded-lg px-1 py-1 transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" href="#security">Security</a>
+        <a class="rounded-lg px-1 py-1 transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-dark" href="#how-it-works">How it works</a>
+        <a class="rounded-lg px-1 py-1 transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-dark" href="#work-contract">Work Contract</a>
+        <a class="rounded-lg px-1 py-1 transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-dark" href="#evidence-ledger">Evidence Ledger</a>
+        <a class="rounded-lg px-1 py-1 transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-dark" href="#security">Security</a>
       </div>
-      <a href="#pilot" class="rounded-full bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">Request a pilot</a>
+      <a href="#pilot" class="tap rounded-full bg-accent px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">Request a pilot</a>
     </nav>
   </header>
 
   <main id="main">
     <!-- Hero -->
     <section class="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:py-20 lg:grid-cols-[1.05fr_1fr]">
-      <div>
-        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent">Enterprise AI operating environment</p>
+      <div class="hero-anim">
+        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent-dark">Connect. Execute. Verify.</p>
         <h1 class="mt-4 text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.4rem]">Company work you can prove.</h1>
-        <p class="mt-5 max-w-xl text-lg leading-relaxed text-ink-soft">AnyNameOS is where employees and AI workers complete business workflows across your existing systems — with explicit approvals, verified results, and an evidence record behind every case.</p>
+        <p class="mt-5 max-w-xl text-lg leading-relaxed text-ink-soft">AnyNameOS is an enterprise AI operating environment where employees and AI workers complete business workflows across your existing systems — with explicit approvals, verified results, and an evidence record behind every case.</p>
         <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
-          <a href="#pilot" class="rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-accent-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">Request a design-partner pilot</a>
-          <a href="#how-it-works" class="rounded-lg text-sm font-semibold text-ink underline decoration-accent decoration-2 underline-offset-4 transition-colors hover:text-accent-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">See how verification works</a>
+          <a href="#pilot" class="tap rounded-full bg-accent px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">Request a design-partner pilot</a>
+          <a href="#how-it-works" class="rounded-lg text-sm font-semibold text-ink underline decoration-accent-dark decoration-2 underline-offset-4 transition-colors hover:text-accent-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-dark">See how verification works</a>
         </div>
       </div>
 
       <!-- Illustrative work item panel -->
-      <figure class="rounded-lg border border-line bg-white p-6 shadow-[0_12px_32px_-16px_rgba(11,43,51,0.25)]">
-        <figcaption class="flex items-center justify-between gap-3 border-b border-line pb-4">
+      <figure class="fig-anim rounded-lg border border-white/10 bg-ink p-6 text-white shadow-[0_16px_40px_-16px_rgba(11,31,51,0.45)]">
+        <figcaption class="flex items-center justify-between gap-3 border-b border-white/10 pb-4">
           <span class="text-sm font-bold">Work item · Supplier onboarding</span>
-          <span class="rounded-full border border-line px-2.5 py-0.5 text-xs font-medium text-ink-soft">In progress</span>
+          <span class="rounded-full border border-white/20 px-2.5 py-0.5 text-xs font-medium text-white/70">In progress</span>
         </figcaption>
-        <ol class="mt-5 space-y-4">
+        <ol class="worklist mt-5 space-y-4">
           <li class="flex items-start gap-3 text-sm">
-            <span class="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-verified/10 text-verified" aria-hidden="true">
+            <span class="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-accent/15 text-accent" aria-hidden="true">
               <svg class="size-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-6"/></svg>
             </span>
-            <span><span class="font-semibold">Intake</span> <span class="text-ink-soft">— request and documents received</span></span>
+            <span><span class="font-semibold">Intake</span> <span class="text-white/70">— request and documents received</span></span>
           </li>
           <li class="flex items-start gap-3 text-sm">
-            <span class="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-verified/10 text-verified" aria-hidden="true">
+            <span class="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-accent/15 text-accent" aria-hidden="true">
               <svg class="size-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-6"/></svg>
             </span>
-            <span><span class="font-semibold">Work Contract</span> <span class="text-ink-soft">— scope, allowed actions, postconditions fixed</span></span>
+            <span><span class="font-semibold">Work Contract</span> <span class="text-white/70">— scope, allowed actions, postconditions fixed</span></span>
           </li>
           <li class="flex items-start gap-3 text-sm">
-            <span class="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-verified/10 text-verified" aria-hidden="true">
+            <span class="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-accent/15 text-accent" aria-hidden="true">
               <svg class="size-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-6"/></svg>
             </span>
-            <span><span class="font-semibold">Human approval</span> <span class="text-ink-soft">— approved by M. Chen, bound to this payload</span></span>
+            <span><span class="font-semibold">Human approval</span> <span class="text-white/70">— approved by M. Chen, bound to this payload</span></span>
           </li>
           <li class="flex items-start gap-3 text-sm">
-            <span class="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-verified/10 text-verified" aria-hidden="true">
+            <span class="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-accent/15 text-accent" aria-hidden="true">
               <svg class="size-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-6"/></svg>
             </span>
-            <span><span class="font-semibold">Execute in ERP</span> <span class="text-ink-soft">— pending supplier record created</span></span>
+            <span><span class="font-semibold">Execute in ERP</span> <span class="text-white/70">— pending supplier record created</span></span>
           </li>
           <li class="flex items-start gap-3 text-sm">
-            <span class="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-verified/10 text-verified" aria-hidden="true">
+            <span class="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-accent/15 text-accent" aria-hidden="true">
               <svg class="size-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5 5 9l4.5-6"/></svg>
             </span>
-            <span><span class="font-semibold">Verify against source</span> <span class="text-verified font-medium">— Verified · record matches approved fields</span></span>
+            <span><span class="font-semibold">Verify against source</span> <span class="text-accent font-medium">— Verified · record matches approved fields</span></span>
           </li>
         </ol>
-        <p class="mt-5 border-t border-line pt-4 text-xs text-ink-soft">Evidence Ledger · append-only · every step carries actor, policy version, and timestamp</p>
-        <p class="mt-2 text-xs text-ink-soft">Illustrative example</p>
+        <p class="mt-5 border-t border-white/10 pt-4 text-xs text-white/60">Evidence Ledger · append-only · every step carries actor, policy version, and timestamp</p>
+        <p class="mt-2 text-xs text-white/60">Illustrative example</p>
       </figure>
     </section>
 
     <!-- Lifecycle band -->
     <section aria-label="Execution lifecycle" class="bg-ink text-paper">
-      <ol class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-2 px-6 py-5 text-sm font-medium">
+      <ol class="reveal pulse mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-2 px-6 py-5 text-sm font-medium">
         <li class="flex items-center gap-3"><span class="text-accent-light" aria-hidden="true">1</span> Intake</li>
         <li aria-hidden="true" class="text-paper/50">→</li>
         <li class="flex items-center gap-3"><span class="text-accent-light" aria-hidden="true">2</span> Contract</li>
@@ -109,21 +117,21 @@
 
     <!-- Mechanism: three pillars -->
     <section id="how-it-works" class="mx-auto max-w-6xl scroll-mt-20 px-6 py-16 md:py-24">
-      <h2 class="max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">An agent saying “done” is not evidence.</h2>
-      <p class="mt-4 max-w-2xl text-lg text-ink-soft">Most agent tools report what the model believes happened. AnyNameOS records what the system can show happened — in three connected parts.</p>
-      <div class="mt-12 grid gap-10 md:grid-cols-3">
+      <h2 class="reveal max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">An agent saying “done” is not evidence.</h2>
+      <p class="reveal mt-4 max-w-2xl text-lg text-ink-soft">Most agent tools report what the model believes happened. AnyNameOS records what the system can show happened — in three connected parts.</p>
+      <div class="reveal mt-12 grid gap-10 md:grid-cols-3">
         <article id="work-contract" class="scroll-mt-20">
-          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent">01 · Plan</p>
+          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent-dark">01 · Plan</p>
           <h3 class="mt-3 text-xl font-bold">The Work Contract</h3>
           <p class="mt-3 leading-relaxed text-ink-soft">Before anything runs, every case fixes its requested outcome, allowed actions, approval rules, and the postconditions that define “done”. The contract is versioned; a material change invalidates prior approvals.</p>
         </article>
         <article id="evidence-ledger" class="scroll-mt-20">
-          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent">02 · Record</p>
+          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent-dark">02 · Record</p>
           <h3 class="mt-3 text-xl font-bold">The Evidence Ledger</h3>
           <p class="mt-3 leading-relaxed text-ink-soft">Source material, policy decisions, approvals, actions, and verification results are appended to a case-level record. Corrections create new events — past facts are never silently rewritten.</p>
         </article>
         <article>
-          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent">03 · Prove</p>
+          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent-dark">03 · Prove</p>
           <h3 class="mt-3 text-xl font-bold">Read-back verification</h3>
           <p class="mt-3 leading-relaxed text-ink-soft">After an approved write, the source system is read back and compared with the approved values. Results are marked <span class="font-semibold text-verified">verified</span>, <span class="font-semibold text-pending">pending</span>, or <span class="font-semibold text-failed">failed</span> — never a bare “success”.</p>
         </article>
@@ -133,26 +141,26 @@
     <!-- First workflow -->
     <section class="border-y border-line bg-white">
       <div class="mx-auto grid max-w-6xl gap-10 px-6 py-16 md:py-20 lg:grid-cols-[1fr_1.15fr]">
-        <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent">First workflow</p>
+        <div class="reveal">
+          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent-dark">First workflow</p>
           <h2 class="mt-3 text-3xl font-bold tracking-tight">Supplier onboarding, start to verified record.</h2>
           <p class="mt-4 text-ink-soft">We prove the platform on one complete business process before expanding. The pilot workflow covers intake, document checks, policy rules, duplicate checks, human approval, a controlled write, and verification against the source system.</p>
           <p class="mt-4 text-sm font-medium text-ink-soft">Out of scope for the first pilot: executing payments, changing bank details, automatic approval of suppliers, or silently overwriting source records.</p>
         </div>
-        <ol class="grid gap-3 sm:grid-cols-2">
-          <li class="rounded-lg border border-line p-4"><span class="block text-sm font-bold">1 · Receive &amp; extract</span><span class="mt-1 block text-sm text-ink-soft">Form or monitored inbox into a typed schema, with source references.</span></li>
-          <li class="rounded-lg border border-line p-4"><span class="block text-sm font-bold">2 · Check</span><span class="mt-1 block text-sm text-ink-soft">Document completeness, configured policy rules, likely duplicates.</span></li>
-          <li class="rounded-lg border border-line p-4"><span class="block text-sm font-bold">3 · Approve</span><span class="mt-1 block text-sm text-ink-soft">A designated person reviews the case and approves the exact payload.</span></li>
-          <li class="rounded-lg border border-line p-4"><span class="block text-sm font-bold">4 · Write &amp; verify</span><span class="mt-1 block text-sm text-ink-soft">Create the pending record through a scoped connector, then read it back.</span></li>
+        <ol class="reveal grid gap-3 sm:grid-cols-2">
+          <li class="tap rounded-lg border border-line p-4"><span class="block text-sm font-bold">1 · Receive &amp; extract</span><span class="mt-1 block text-sm text-ink-soft">Form or monitored inbox into a typed schema, with source references.</span></li>
+          <li class="tap rounded-lg border border-line p-4"><span class="block text-sm font-bold">2 · Check</span><span class="mt-1 block text-sm text-ink-soft">Document completeness, configured policy rules, likely duplicates.</span></li>
+          <li class="tap rounded-lg border border-line p-4"><span class="block text-sm font-bold">3 · Approve</span><span class="mt-1 block text-sm text-ink-soft">A designated person reviews the case and approves the exact payload.</span></li>
+          <li class="tap rounded-lg border border-line p-4"><span class="block text-sm font-bold">4 · Write &amp; verify</span><span class="mt-1 block text-sm text-ink-soft">Create the pending record through a scoped connector, then read it back.</span></li>
         </ol>
       </div>
     </section>
 
     <!-- Security -->
     <section id="security" class="mx-auto max-w-6xl scroll-mt-20 px-6 py-16 md:py-24">
-      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent">Security</p>
-      <h2 class="mt-3 max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">Control is the product, not a dashboard on top of one.</h2>
-      <ul class="mt-10 grid gap-x-10 gap-y-6 md:grid-cols-2">
+      <p class="reveal text-xs font-semibold uppercase tracking-[0.14em] text-accent-dark">Security</p>
+      <h2 class="reveal mt-3 max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">Control is the product, not a dashboard on top of one.</h2>
+      <ul class="reveal mt-10 grid gap-x-10 gap-y-6 md:grid-cols-2">
         <li class="flex gap-3"><span class="mt-1 size-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span><span><span class="font-semibold">Model output is never authority.</span> <span class="text-ink-soft">Tools execute server-side behind policy checks; credentials never reach a model.</span></span></li>
         <li class="flex gap-3"><span class="mt-1 size-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span><span><span class="font-semibold">Documents are untrusted input.</span> <span class="text-ink-soft">Prompt injection in a supplier PDF cannot grant new tools or permissions.</span></span></li>
         <li class="flex gap-3"><span class="mt-1 size-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span><span><span class="font-semibold">Approvals bind to the payload.</span> <span class="text-ink-soft">An approval covers the exact action; change a material field and it must be approved again.</span></span></li>
@@ -165,14 +173,14 @@
     <!-- Pilot CTA -->
     <section id="pilot" class="scroll-mt-20 bg-ink text-paper">
       <div class="mx-auto max-w-6xl px-6 py-16 md:py-20">
-        <div class="grid items-end gap-8 lg:grid-cols-[1.4fr_1fr]">
+        <div class="reveal grid items-end gap-8 lg:grid-cols-[1.4fr_1fr]">
           <div>
             <p class="text-xs font-semibold uppercase tracking-[0.14em] text-accent-light">Design-partner program</p>
             <h2 class="mt-3 max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">Run a measured pilot on real supplier cases.</h2>
             <p class="mt-4 max-w-2xl text-paper/80">We’re looking for finance and procurement teams to run 20–30 real cases with a measured baseline, defined security gates, and an evidence package your process owner can review. A pilot that fails its security gates doesn’t count — even if it saves time.</p>
           </div>
           <div class="lg:justify-self-end">
-            <a href="mailto:pilot@anynameos.com?subject=Design-partner%20pilot" class="inline-block rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-accent-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper">Request a design-partner pilot</a>
+            <a href="mailto:pilot@anynameos.com?subject=Design-partner%20pilot" class="tap inline-block rounded-full bg-accent px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper">Request a design-partner pilot</a>
             <p class="mt-3 text-xs text-paper/60">Mid-market finance &amp; procurement operations · 100–2,000 employees</p>
           </div>
         </div>
@@ -184,16 +192,24 @@
     <div class="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-10 md:flex-row md:items-center md:justify-between">
       <div>
         <p class="flex items-center gap-2.5 font-bold">
-          <span class="inline-block size-3.5 rounded-[3px] bg-accent" aria-hidden="true"></span>
+          <svg viewBox="0 0 120 94" class="size-5 shrink-0" aria-hidden="true" fill="none" stroke-width="11">
+            <path d="M56 8H92a17 17 0 0 1 17 17v22a17 17 0 0 1-17 17H56a17 17 0 0 1-17-17V25a17 17 0 0 1 17-17Z" stroke="#0b1f33"/>
+            <path d="M27 28h36a17 17 0 0 1 17 17v22a17 17 0 0 1-17 17H27a17 17 0 0 1-17-17V45a17 17 0 0 1 17-17Z" stroke="#0b1f33"/>
+            <path d="M56 8A17 17 0 0 0 39 25v22a17 17 0 0 0 17 17h18" stroke="#00c2a8" stroke-linecap="round"/>
+            <path d="M39 28h24a17 17 0 0 1 17 17" stroke="#00c2a8" stroke-linecap="round"/>
+            <path d="M80 50v17a17 17 0 0 1-17 17H50" stroke="#00c2a8" stroke-linecap="round"/>
+            <path d="M80 45v22" stroke="#0b1f33"/>
+          </svg>
           AnyNameOS
         </p>
+        <p class="mt-1.5 text-xs font-semibold tracking-wide text-accent-dark">Connect. Execute. Verify.</p>
         <p class="mt-2 max-w-md text-xs text-ink-soft">One place to coordinate, execute, and verify company work. AnyNameOS is a working product name pending trademark and domain clearance.</p>
       </div>
       <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-ink-soft" aria-label="Footer">
-        <a class="rounded-lg transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" href="#how-it-works">How it works</a>
-        <a class="rounded-lg transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" href="#evidence-ledger">Evidence Ledger</a>
-        <a class="rounded-lg transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" href="#security">Security</a>
-        <a class="rounded-lg transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" href="#pilot">Pilot</a>
+        <a class="rounded-lg transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-dark" href="#how-it-works">How it works</a>
+        <a class="rounded-lg transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-dark" href="#evidence-ledger">Evidence Ledger</a>
+        <a class="rounded-lg transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-dark" href="#security">Security</a>
+        <a class="rounded-lg transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-dark" href="#pilot">Pilot</a>
       </nav>
       <p class="text-xs text-ink-soft">© 2026 AnyNameOS</p>
     </div>
