@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@source "../index.html";
+
+/* AnyNameOS direction tokens — deep petrol + copper, one warm grey family.
+   Shape lock: actions pill, cards/inputs 8px. Never colour alone for status. */
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+
+  --color-ink: #0b2b33;
+  --color-ink-soft: #3e5a63;
+  --color-paper: #faf9f6;
+  --color-accent: #ad5a2f;
+  --color-accent-dark: #9e5129;
+  --color-accent-light: #e08b52;
+  --color-line: #e4e0d8;
+  --color-verified: #1f7a5c;
+  --color-pending: #8f6415;
+  --color-failed: #b3402f;
+}
